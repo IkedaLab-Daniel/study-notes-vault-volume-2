@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello</title>
+    <script>
+        function hello() {
+            if (document.querySelector('h1').innerHTML === 'Hello!') {
+                document.querySelector('h1').innerHTML = 'Goodbye!';
+            } else {
+                document.querySelector('h1').innerHTML = 'Hello!';
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Hello!</h1>
+    <button onclick="hello()">Change</button>
+</body>
+</html>
