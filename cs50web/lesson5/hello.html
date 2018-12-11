@@ -5,20 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hello</title>
     <script>
-        function hello() {
-            let h1_tag = document.querySelector('h1')
-
-            if (h1_tag.innerHTML === 'Hello!') {
-                h1_tag.innerHTML = 'Goodbye!';
-            } else {
-                h1_tag.innerHTML = 'Hello!';
-            }
-        }
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelector('form').onsubmit = function () {
+                alert(`Hello ${document.querySelector('#name').value}!`)
+            };
+        })
     </script>
 </head>
 
 <body>
     <h1>Hello!</h1>
-    <button onclick="hello()">Change</button>
+    <form>
+        <input autofocus id="name" placeholder="Name" ="text">
+        <input type="submit">
+    </form>
 </body>
 </html>
