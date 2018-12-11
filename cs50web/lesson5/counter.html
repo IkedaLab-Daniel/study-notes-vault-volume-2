@@ -16,11 +16,16 @@
                 alert(`Count is now ${counter}`)
             }
         }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            document.querySelector('button').onclick = count;
+        })
+
     </script>
 </head>
 
 <body>
     <h1>Hello!</h1>
-    <button onclick="count()">Count</button>
+    <button>Count</button>
 </body>
 </html>
