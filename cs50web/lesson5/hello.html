@@ -6,10 +6,12 @@
     <title>Hello</title>
     <script>
         function hello() {
-            if (document.querySelector('h1').innerHTML === 'Hello!') {
-                document.querySelector('h1').innerHTML = 'Goodbye!';
+            let h1_tag = document.querySelector('h1')
+
+            if (h1_tag.innerHTML === 'Hello!') {
+                h1_tag.innerHTML = 'Goodbye!';
             } else {
-                document.querySelector('h1').innerHTML = 'Hello!';
+                h1_tag.innerHTML = 'Hello!';
             }
         }
     </script>
