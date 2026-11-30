@@ -1,0 +1,3 @@
+sample = "mark", 
+
+print(sample)
