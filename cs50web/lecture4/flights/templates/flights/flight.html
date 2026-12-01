@@ -1,0 +1,15 @@
+{% extends "flights/layout.html" %}
+
+{% block body %}
+    {% if flight%}
+    <h1>Flight {{ flight.id }}</h1>
+    <ul>
+        <li>Origin: {{ flight.origin }}</li>
+        <li>Desination: {{ flight.destination }}</li>
+        <li>Duration: {{ flight.duration }}</li>
+    </ul>
+    {% else %}
+    <h2>Flight not found</h2>
+    {% endif %}
+
+{% endblock %}
