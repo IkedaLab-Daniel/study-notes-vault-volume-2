@@ -1,6 +1,11 @@
 {% extends "users/layout.html" %}
 
 {% block body %}
+
+{% if message %}
+<div>{{ message }}</div>
+{% endif %}
+
 <form action="{% url 'login' %}" method="POST">
     {% csrf_token %}
     <input type="text" name="username" placeholder="Username">
