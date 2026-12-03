@@ -1,0 +1,16 @@
+{% extends "users/layout.html" %}
+
+{% block body %}
+
+{% if request.user.first_name %}
+    <h1>Welcome, {{ request.user.first_name }}</h1>
+{% else %}
+    <h1>Welcome @{{ request.user.username }}</h1>
+{% endif %}
+
+    <ul>
+        <li>Username: {{ request.user.username }}</li>
+        <li>Email: {{ request.user.email }}</li>
+    </ul>
+
+{% endblock %}
