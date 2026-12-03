@@ -13,4 +13,5 @@
         <li>Email: {{ request.user.email }}</li>
     </ul>
 
+    <a href="{% url 'logout' %}">Log Out</a>
 {% endblock %}

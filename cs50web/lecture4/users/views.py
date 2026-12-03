@@ -26,5 +26,7 @@ def login_view(request):
     return render(request, "users/login.html")
 
 def logout_view(request):
-    pass
-
+    logout(request)
+    return render(request, "users/login.html", {
+        "message": "Logged Out"
+    })
