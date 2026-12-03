@@ -6,9 +6,9 @@ from django.urls import reverse
 def index(request):
     if not request.user.is_authenticated:
         return HttpResponseRedirect(reverse('Login'))
-    
+
 def login_view(request):
-    pass
+    return render(request, "users/login.html")
 
 def logout_view(request):
     pass
